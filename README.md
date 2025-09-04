@@ -1,7 +1,6 @@
 # Publus API Mock
 
-This project is a **code interpretation of the PUBLUS WebAPI specification**.  
-Implemented with **FastAPI + Pydantic** as a mock server for testing purposes.
+This project is a code interpretation of the PUBLUS WebAPI specification. Implemented with FastAPI + Pydantic as a mock server for testing purposes, also added a small front page React+HTML+Bootstrap
 
 ## 📸 Preview
 
