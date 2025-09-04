@@ -4,7 +4,7 @@ This project is a code interpretation of the PUBLUS WebAPI specification. Implem
 
 ## 📸 Preview
 
-![Diabetes Prediction Screenshot](public/publus_demo.png)
+![Diabetes Prediction Screenshot](frontend/public/publus_demo.png)
 
 ## 🚀 Run
 
